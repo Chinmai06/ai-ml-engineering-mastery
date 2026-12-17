@@ -39,11 +39,11 @@ Each level gets broken down in detail when I get close to it.
 
 | ID | Track | Topic | Why (diagnostic link) | Status |
 |---|---|---|---|---|
-| P1.1 | Python | Names, objects, references, mutability, hashability | D1-Q1, D1-Q8 | Currently learning |
-| P1.2 | Python | Numbers and operators: `//`, `%`, `**`, precedence | D1-Q2 | Not started |
-| P1.3 | Python | Strings: indexing, slicing, methods | D1-Q3 | Not started |
-| P1.4 | Python | Functions: parameters, `return`, testing with `assert` | D1-Q5, Q6 | Not started |
-| CT1.1 | Thinking | Breaking a problem down: inputs/outputs, small examples, edge cases, brute force first | D1-Q5 | Not started |
+| P1.1 | Python | Names, objects, references, mutability, hashability | D1-Q1, D1-Q8 | Assessment pending |
+| P1.2 | Python | Numbers and operators: `//`, `%`, `**`, precedence | D1-Q2 | Needs practice |
+| P1.3 | Python | Strings: indexing, slicing, methods | D1-Q3 | Needs practice |
+| P1.4 | Python | Functions: parameters, `return`, testing with `assert` | D1-Q5, Q6 | Currently learning |
+| CT1.1 | Thinking | Breaking a problem down: inputs/outputs, small examples, edge cases, brute force first | D1-Q5 | Currently learning |
 | P1.5 | Python | Lists + loops: single-pass patterns | D1-Q5 | Not started |
 | D1.1 | DSA | Linear scan, tracking state while looping → **redo D1-Q5** | D1-Q5 | Prerequisite pending |
 | D1.2 | DSA | Counting operations: Big-O intuition | D1-Q5 | Prerequisite pending |

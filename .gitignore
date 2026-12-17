@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Environments + secrets
+.venv/
+venv/
+.env
+*.env
+
+# Data + model weights (too big / possibly private)
+data/raw/
+data/private/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+
+# OS / editor
+.DS_Store
+Thumbs.db
