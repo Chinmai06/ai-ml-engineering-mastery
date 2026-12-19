@@ -1,36 +1,40 @@
 # Next session
 
-_Last updated: 2026-12-16 (session 3 recorded)_
+_Last updated: 2026-12-18 (end of session 4)_
 
 ## Where I am
 
-- Level 1: P1.1–P1.3 at level 3; P1.4 (functions) at level 3; CT1.1 (planning) at level 2
-- Level 1 progress: **26/80 (32.5%)**
+- Level 1 progress: **33/80 (41%)**
+- **Diagnostic Q5 redone** (guided, 11/11 tests): one pass, O(n) time, O(1) memory
+- Git works from the terminal: `git add .` → `git commit -m "..."` → `git push`
 
-## Session 4 plan
+## Start next session with (Mode A, NO hints)
 
-1. **Git setup**: clone the repo, commit and push from the terminal (15 min)
-2. Warm-up: a clean-once refactor + a method-without-assignment check
-3. **F3**: a new problem solved with the full 5-step method, plan sent BEFORE any code
-4. Then P1.5 (lists + loops) and D1.1 (linear scan), building up to **redoing diagnostic Q5**
+1. Closed book: write `largest(nums)` from memory, with asserts
+2. **Unseen linear-scan problem**: proves D1.1 is independent (a cousin of Q5)
+3. **Plan first**: steps 1–4 + a hand trace before ANY code. Code without a plan won't be reviewed
+
+## Then
+
+- **P1.6: Dicts and sets** (intro to hashing) → **P1.7: Sorting with `key`** → **redo diagnostic Q6** (`top_words`)
+- Then the math track starts: M1.1 (mean/median/variance)
 
 ## Still pending
 
 - [ ] Private repo for ASSESSMENTS.md
-- [ ] Redo D1-Q5 (`second_largest`) after P1.5 + D1.1
-- [ ] Redo D1-Q6 (`top_words`) after P1.6 + P1.7
 
 ## Habits I'm building
 
-- **Plan first (steps 1–4), then code.** Missed on Q5, E5 and F2
-- **Predict → run → compare.** Running is my own work, not AI help
-- **Keep method results:** `x = x.strip()`, not `x.strip()`
-- **Use the exact names from the spec**
-- Give a confidence rating (1–5) with each answer
+- **Plan + trace before code.** Missed 5 times; it's the #1 habit holding me back
+- **Rename template variables to MY names** before running
+- **Fix the logic, not the test.** No special cases just to pass
+- `==` for values, `is` only for `None`
+- Predict → run → compare; give confidence ratings (1–5)
 
-## Session 3 summary
+## Session 4 summary
 
-- Warm-up: fixed negative `%` using the rule; caught the unkept `.strip()` and the step-slice start
-- P1.4: `return` vs `print`, `None`, early return, local scope, docstrings, `assert` tests
-- CT1.1: the 5-step method; F2 `is_palindrome` passes all tests
-- Level 1: 24/80 → 26/80
+- Git setup: clone, add, commit, push ✓
+- Warm-up: compute once and drop redundant code; `split` keeps inner spaces
+- D1.1: `largest` (walkthrough → one pass → refactor); Big-O: O(n) time, O(1) space
+- **Diagnostic Q5 redo passes all tests**
+- Level 1: 26/80 → 33/80
