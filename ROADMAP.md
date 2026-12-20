@@ -47,7 +47,7 @@ Each level gets broken down in detail when I get close to it.
 | P1.5 | Python | Lists + loops: single-pass patterns | D1-Q5 | Needs practice |
 | D1.1 | DSA | Linear scan, tracking state while looping → **redo D1-Q5** ✓ (guided) | D1-Q5 | Assessment pending |
 | D1.2 | DSA | Counting operations: Big-O intuition | D1-Q5 | Currently learning |
-| P1.6 | Python | Dicts and sets, intro to hashing → **redo D1-Q6** | D1-Q4, Q6 | Not started |
+| P1.6 | Python | Dicts and sets, intro to hashing → **redo D1-Q6** | D1-Q4, Q6 | Currently learning |
 | P1.7 | Python/DSA | Sorting with `key`, tie-breaking | D1-Q6 | Prerequisite pending |
 | M1.1 | Math | Mean, median, variance, std (by hand + Python) | D2-Q4 | Not started |
 | M1.2 | Math | Probability basics → conditional probability → Bayes | D2-Q3 | Not started |
