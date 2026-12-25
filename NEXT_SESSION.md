@@ -1,22 +1,23 @@
 # Next session
 
-_Last updated: 2026-12-23 (end of session 7)_
+_Last updated: 2026-12-24 (end of session 8)_
 
 ## Where I am
 
-- Level 1 progress: **40/80 (50%)**
-- **D1.1 linear scan: level 4, independent**. My first mastered topic
-- M1.1 descriptive stats: by hand + from scratch (level 3)
+- Level 1 progress: **42/80 (52.5%)**
+- M1.2: Bayes by counting (trees), base-rate trap, checked with a simulation (level 3)
+- **Diagnostic Q3 (fraud Bayes): solved and explained**
 
 ## Start next session with (closed book)
 
-1. Variance + std by hand on new data, then check with code
-2. Explain in 2 sentences: why square the deviations? when is the median better than the mean?
+1. A new Bayes tree (different numbers), then the percent as a decimal
+2. P(A | B) on dice: "shrink the world"
+3. In one sentence: what is a base rate?
 
 ## Then
 
-- **M1.2: Probability basics → conditional probability → Bayes** (diagnostic Q3, the fraud detector)
-- Then M1.3 vectors / dot product · M1.4 derivatives → gradient descent · ML1.1 · ML1.2
+- **M1.3: Vectors, dot product, norms, cosine similarity** (diagnostic D2-Q1)
+- Then M1.4 derivatives → gradient descent · ML1.1 · ML1.2 (precision IS P(real | flagged))
 - **Level 1 exit:** closed-book test ≥ 80% + text frequency analyzer project
 
 ## Still pending
@@ -26,15 +27,15 @@ _Last updated: 2026-12-23 (end of session 7)_
 
 ## Habits I'm building
 
-- **Empty-input check at the top of every function**
-- **"From scratch" means no library inside**; tests must check MY code
-- **Call functions to get values** (`m = my_mean(nums)`), never reach inside them
-- Plan + trace before code; answer every part; paste MY output
+- **Check every hand calculation with code** (two slips caught this way)
+- **10% = 0.10; 0.947 = 94.7%**
+- **Paste MY output** every time
+- Plan before code; answer every part
 
-## Session 7 summary
+## Session 8 summary
 
-- C2 `count_increases`: unseen, no hints, plan → trace → code → **D1.1 independent**
-- M1.1: symbols (Σ, x̄, σ), mean/median/mode/variance/std; n vs n−1 gotcha
-- Outlier test: mean +15.83 vs median +0.5
-- Built `my_mean` / `my_median` / `my_variance`, stress-tested against `statistics`
-- Level 1: 38/80 → 40/80
+- Warm-up: stats by hand ✓
+- M1.2: P(A), not / or / and, conditional probability, Bayes by counting
+- Fraud 15% vs spam 70% vs 50%-fraud 95%: same detector, only the base rate changed
+- `bayes()` + `simulate()`: 100,000 random transactions agree with the formula
+- Level 1: 40/80 → 42/80
