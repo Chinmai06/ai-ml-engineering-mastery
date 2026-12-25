@@ -45,11 +45,11 @@ Each level gets broken down in detail when I get close to it.
 | P1.4 | Python | Functions: parameters, `return`, testing with `assert` | D1-Q5, Q6 | Currently learning |
 | CT1.1 | Thinking | Breaking a problem down: inputs/outputs, small examples, edge cases, brute force first | D1-Q5 | Currently learning |
 | P1.5 | Python | Lists + loops: single-pass patterns | D1-Q5 | Needs practice |
-| D1.1 | DSA | Linear scan, tracking state while looping → **redo D1-Q5** ✓ (guided) | D1-Q5 | Assessment pending |
+| D1.1 | DSA | Linear scan, tracking state while looping → **redo D1-Q5** ✓ (guided) | D1-Q5 | **Mastered (level 4)** |
 | D1.2 | DSA | Counting operations: Big-O intuition | D1-Q5 | Currently learning |
-| P1.6 | Python | Dicts and sets, intro to hashing → **redo D1-Q6** | D1-Q4, Q6 | Currently learning |
-| P1.7 | Python/DSA | Sorting with `key`, tie-breaking | D1-Q6 | Prerequisite pending |
-| M1.1 | Math | Mean, median, variance, std (by hand + Python) | D2-Q4 | Not started |
+| P1.6 | Python | Dicts and sets, intro to hashing → **redo D1-Q6** | D1-Q4, Q6 | Needs practice |
+| P1.7 | Python/DSA | Sorting with `key`, tie-breaking → **redo D1-Q6** ✓ (guided) | D1-Q6 | Needs practice |
+| M1.1 | Math | Mean, median, variance, std (by hand + Python) | D2-Q4 | Needs practice |
 | M1.2 | Math | Probability basics → conditional probability → Bayes | D2-Q3 | Not started |
 | M1.3 | Math | Vectors, dot product, norms, cosine similarity | D2-Q1 | Not started |
 | M1.4 | Math/DL | Derivatives refresher → gradient descent on a 1D function by hand | D2-Q2, Q7 | Not started |

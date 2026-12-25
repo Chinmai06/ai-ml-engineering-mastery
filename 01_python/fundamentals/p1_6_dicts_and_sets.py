@@ -28,3 +28,33 @@ print(type({}), type(set()))           # <class 'dict'> <class 'set'>
 # stock["banana"]                      # KeyError: 'banana'
 print(stock.get("banana", 0))          # 0: safe read, dict unchanged
 print("banana" in stock)               # False
+
+
+# C1: first duplicate order ID (session 6)
+# v1, dict of counts (guided: hint for the if-condition)
+def first_duplicate_v1(order_ids):
+    count_dict = {}
+    for orders in order_ids:
+        count_dict[orders] = count_dict.get(orders, 0) + 1
+        if count_dict.get(orders) > 1:
+            return orders
+    return None                        # only after checking EVERY id
+
+
+# v2, set: I only need "have I seen it?" (refactor done on my own)
+def first_duplicate(order_ids):
+    seen = set()
+    for orders in order_ids:
+        if orders in seen:             # check BEFORE add, or every id "repeats"
+            return orders
+        seen.add(orders)
+    return None
+
+
+for f in (first_duplicate_v1, first_duplicate):
+    assert f([5, 3, 9, 3, 5]) == 3
+    assert f([1, 2, 3]) == None
+    assert f([]) == None
+    assert f([7, 7]) == 7
+    assert f([2, 1, 2, 1]) == 2
+print("C1 tests passed")

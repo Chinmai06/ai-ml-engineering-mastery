@@ -1,39 +1,40 @@
 # Next session
 
-_Last updated: 2026-12-19 (end of session 5)_
+_Last updated: 2026-12-23 (end of session 7)_
 
 ## Where I am
 
-- Level 1 progress: **34/80 (42.5%)**
-- First LeetCode problem: **LC 121** `max_profit` (guided; stress-tested against brute force)
-- P1.6 (dicts and sets) started: concepts + 4 predictions done
+- Level 1 progress: **40/80 (50%)**
+- **D1.1 linear scan: level 4, independent**. My first mastered topic
+- M1.1 descriptive stats: by hand + from scratch (level 3)
 
-## Start next session with
+## Start next session with (closed book)
 
-1. Quick P1.6 retest (closed book): `in` on a dict, `{}` vs `set()`, `d[k] = v` vs `d.get(k, 0)`
-2. **Optional:** submit LC 121 on leetcode.com (adapt to `class Solution: def maxProfit(self, prices)`)
+1. Variance + std by hand on new data, then check with code
+2. Explain in 2 sentences: why square the deviations? when is the median better than the mean?
 
 ## Then
 
-- P1.6 coding: write small functions with dicts/sets (counting, dedupe, lookups)
-- **P1.7: Sorting with `key`** → **redo diagnostic Q6** (`top_words`)
-- D1.1 still needs one **unseen problem solved with no hints** to count as independent
+- **M1.2: Probability basics → conditional probability → Bayes** (diagnostic Q3, the fraud detector)
+- Then M1.3 vectors / dot product · M1.4 derivatives → gradient descent · ML1.1 · ML1.2
+- **Level 1 exit:** closed-book test ≥ 80% + text frequency analyzer project
 
 ## Still pending
 
 - [ ] Private repo for ASSESSMENTS.md
+- [ ] Optional: submit LC 121 on leetcode.com
 
 ## Habits I'm building
 
-- **Plan + trace before code, using ONE rule for every step**
-- **Answer every part of the question** (output AND Big-O)
-- **Rename template variables to my names**; check `nums` vs `num`
-- Predict → run → compare; give confidence ratings (1–5)
+- **Empty-input check at the top of every function**
+- **"From scratch" means no library inside**; tests must check MY code
+- **Call functions to get values** (`m = my_mean(nums)`), never reach inside them
+- Plan + trace before code; answer every part; paste MY output
 
-## Session 5 summary
+## Session 7 summary
 
-- `largest` rebuilt from memory (one name slip)
-- LC 121: plan → failing trace → "carry the best profit" → one-pass O(n)/O(1) → refactor
-- Learned stress testing (compare a fast solution against brute force)
-- P1.6: dicts (keys, `.get`, counting pattern, `in` on keys), sets (unique, `set()` vs `{}`)
-- Level 1: 33/80 → 34/80
+- C2 `count_increases`: unseen, no hints, plan → trace → code → **D1.1 independent**
+- M1.1: symbols (Σ, x̄, σ), mean/median/mode/variance/std; n vs n−1 gotcha
+- Outlier test: mean +15.83 vs median +0.5
+- Built `my_mean` / `my_median` / `my_variance`, stress-tested against `statistics`
+- Level 1: 38/80 → 40/80
