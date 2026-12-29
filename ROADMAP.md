@@ -51,8 +51,8 @@ Each level gets broken down in detail when I get close to it.
 | P1.7 | Python/DSA | Sorting with `key`, tie-breaking → **redo D1-Q6** ✓ (guided) | D1-Q6 | Needs practice |
 | M1.1 | Math | Mean, median, variance, std (by hand + Python) | D2-Q4 | Needs practice |
 | M1.2 | Math | Probability basics → conditional probability → Bayes | D2-Q3 | Needs practice |
-| M1.3 | Math | Vectors, dot product, norms, cosine similarity | D2-Q1 | Not started |
-| M1.4 | Math/DL | Derivatives refresher → gradient descent on a 1D function by hand | D2-Q2, Q7 | Not started |
+| M1.3 | Math | Vectors, dot product, norms, cosine similarity | D2-Q1 | Needs practice |
+| M1.4 | Math/DL | Derivatives refresher → gradient descent on a 1D function by hand | D2-Q2, Q7 | Currently learning |
 | ML1.1 | ML | What ML does; train/val/test; overfitting vs underfitting; leakage | D2-Q5, Q8 | Not started |
 | ML1.2 | ML | Accuracy trap, confusion matrix, precision/recall | D2-Q6 | Not started |
 

@@ -1,23 +1,17 @@
 # Next session
 
-_Last updated: 2026-12-24 (end of session 8)_
+_Last updated: 2026-12-28 (session 9 recorded)_
 
 ## Where I am
 
-- Level 1 progress: **42/80 (52.5%)**
-- M1.2: Bayes by counting (trees), base-rate trap, checked with a simulation (level 3)
-- **Diagnostic Q3 (fraud Bayes): solved and explained**
+- Level 1 progress: **44/80 (55%)**
+- M1.2 Bayes: **independent (level 4)**
+- M1.3 vectors: by hand + from scratch + mini recommender (level 3)
 
-## Start next session with (closed book)
+## Now
 
-1. A new Bayes tree (different numbers), then the percent as a decimal
-2. P(A | B) on dice: "shrink the world"
-3. In one sentence: what is a base rate?
-
-## Then
-
-- **M1.3: Vectors, dot product, norms, cosine similarity** (diagnostic D2-Q1)
-- Then M1.4 derivatives → gradient descent · ML1.1 · ML1.2 (precision IS P(real | flagged))
+- **M1.4: Derivatives → gradient descent** (by hand, then in code)
+- Then ML1.1 (what ML does, train/val/test, overfitting, leakage) · ML1.2 (accuracy trap, precision/recall)
 - **Level 1 exit:** closed-book test ≥ 80% + text frequency analyzer project
 
 ## Still pending
@@ -27,15 +21,14 @@ _Last updated: 2026-12-24 (end of session 8)_
 
 ## Habits I'm building
 
-- **Check every hand calculation with code** (two slips caught this way)
-- **10% = 0.10; 0.947 = 94.7%**
-- **Paste MY output** every time
-- Plan before code; answer every part
+- **Run before sending.** Every version, every time
+- **Every function gets a live (uncommented) test**
+- **Round, don't truncate**; parentheses around denominators
+- Plan before code; answer every part; paste MY output
 
-## Session 8 summary
+## Session 9 summary
 
-- Warm-up: stats by hand ✓
-- M1.2: P(A), not / or / and, conditional probability, Bayes by counting
-- Fraud 15% vs spam 70% vs 50%-fraud 95%: same detector, only the base rate changed
-- `bayes()` + `simulate()`: 100,000 random transactions agree with the formula
-- Level 1: 40/80 → 42/80
+- New Bayes tree on my own → M1.2 independent
+- M1.3: dot product, norm, distance, cosine similarity (direction vs size)
+- `dot` / `norm` / `cosine` from scratch + `recommend()`, a content-based recommender
+- Level 1: 42/80 → 44/80
