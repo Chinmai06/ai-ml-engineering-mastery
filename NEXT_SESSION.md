@@ -1,34 +1,39 @@
 # Next session
 
-_Last updated: 2026-12-28 (session 9 recorded)_
+_Last updated: 2026-12-29 (end of session 10)_
 
 ## Where I am
 
-- Level 1 progress: **44/80 (55%)**
-- M1.2 Bayes: **independent (level 4)**
-- M1.3 vectors: by hand + from scratch + mini recommender (level 3)
+- Level 1 progress: **49/80 (61%)**
+- **All 16 Level 1 topics covered**
 
-## Now
+## Next session: LEVEL 1 EXIT TEST
 
-- **M1.4: Derivatives → gradient descent** (by hand, then in code)
-- Then ML1.1 (what ML does, train/val/test, overfitting, leakage) · ML1.2 (accuracy trap, precision/recall)
-- **Level 1 exit:** closed-book test ≥ 80% + text frequency analyzer project
+**Rules:** closed book, **no AI**, no notes, no internet.
+- Coding parts: VS Code + running code is allowed and expected (testing is part of the skill)
+- Hand-math parts: calculator only for square roots
 
-## Still pending
+**Sections (delivered in batches):**
+1. Python: predict output + write functions (P1.1–P1.7)
+2. DSA: one unseen one-pass problem, plan first (D1.1–D1.2)
+3. Math: stats, Bayes tree, vectors/cosine, derivative + GD steps (M1.1–M1.4)
+4. ML concepts: overfitting, leakage, precision/recall scenario (ML1.1–ML1.2)
 
-- [ ] Private repo for ASSESSMENTS.md
-- [ ] Optional: submit LC 121 on leetcode.com
+**Scoring:** the 100-point rubric (correctness 25, concepts 20, problem-solving 20, efficiency 15, code quality and testing 10, explanation 10). **Pass = 80+.**
 
-## Habits I'm building
+## After the test
 
-- **Run before sending.** Every version, every time
-- **Every function gets a live (uncommented) test**
-- **Round, don't truncate**; parentheses around denominators
-- Plan before code; answer every part; paste MY output
+- **Level 1 project:** text frequency analyzer (designed and built by me)
+- Then Level 2: functions in depth, files, exceptions, OOP intro · arrays/strings/hashing patterns · NumPy/Pandas · linear regression from scratch
 
-## Session 9 summary
+## Habits to bring to the test
 
-- New Bayes tree on my own → M1.2 independent
-- M1.3: dot product, norm, distance, cosine similarity (direction vs size)
-- `dot` / `norm` / `cosine` from scratch + `recommend()`, a content-based recommender
-- Level 1: 42/80 → 44/80
+- Plan before code · run before sending · live tests · round, don't truncate · answer every part
+
+## Session 10 summary
+
+- M1.4: derivatives, numerical slope check, GD by hand (converge / oscillate / diverge), `gradient_descent()` on my own
+- GD = training: weight, loss, gradient sign
+- ML1.1: features/labels, params vs hyperparams, train/val/test, over/underfitting, leakage
+- ML1.2: confusion matrix, precision/recall/F1, baselines, choosing metrics by cost
+- Level 1: 44/80 → 49/80

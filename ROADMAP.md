@@ -52,9 +52,9 @@ Each level gets broken down in detail when I get close to it.
 | M1.1 | Math | Mean, median, variance, std (by hand + Python) | D2-Q4 | Needs practice |
 | M1.2 | Math | Probability basics → conditional probability → Bayes | D2-Q3 | Needs practice |
 | M1.3 | Math | Vectors, dot product, norms, cosine similarity | D2-Q1 | Needs practice |
-| M1.4 | Math/DL | Derivatives refresher → gradient descent on a 1D function by hand | D2-Q2, Q7 | Currently learning |
-| ML1.1 | ML | What ML does; train/val/test; overfitting vs underfitting; leakage | D2-Q5, Q8 | Not started |
-| ML1.2 | ML | Accuracy trap, confusion matrix, precision/recall | D2-Q6 | Not started |
+| M1.4 | Math/DL | Derivatives refresher → gradient descent on a 1D function by hand | D2-Q2, Q7 | Needs practice |
+| ML1.1 | ML | What ML does; train/val/test; overfitting vs underfitting; leakage | D2-Q5, Q8 | Needs practice |
+| ML1.2 | ML | Accuracy trap, confusion matrix, precision/recall | D2-Q6 | Needs practice |
 
 **To finish Level 1:**
 - Score 80%+ on a closed-book, AI-free test
